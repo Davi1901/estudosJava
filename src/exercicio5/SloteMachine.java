@@ -66,7 +66,6 @@ public class SloteMachine {
         for (int i = 0; i < 3; i++){
             linha[i] = simbolos[random.nextInt(simbolos.length)];
         }
-
         return linha;
     }
 
@@ -85,6 +84,7 @@ public class SloteMachine {
                 case "🔔" -> aposta * 10;
                 case "⭐" -> aposta * 20;
                 default -> 0;
+
             };
         } else if (linha[0].equals(linha[1])){
             return switch (linha[0]){
@@ -94,9 +94,9 @@ public class SloteMachine {
                 case "🔔" -> aposta * 5;
                 case "⭐" -> aposta * 10;
                 default -> 0;
-            };
 
-        } else if(linha[1].equals(linha[2])){
+            };
+        } else if (linha[1].equals(linha[2])){
             return switch (linha[1]){
                 case "🍒" -> aposta * 2;
                 case "🍉" -> aposta * 3;
@@ -104,9 +104,8 @@ public class SloteMachine {
                 case "🔔" -> aposta * 5;
                 case "⭐" -> aposta * 10;
                 default -> 0;
-        };
-
-    }
+            };
+        }
         return 0;
     }
 
