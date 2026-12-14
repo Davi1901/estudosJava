@@ -14,8 +14,12 @@ public class ContaBancaria {
     }
 
     void depositar(double valor){
-        System.out.println("Deposito feito!");
-        saldo += valor;
+        if (contaAtiva && valor > 0){
+            System.out.println("Deposito feito!");
+            saldo += valor;
+        } else {
+            System.out.println("ERRO! Operação cancelada.");
+        }
     }
 
     void bloquearConta(){
@@ -26,5 +30,18 @@ public class ContaBancaria {
     void desbloquearConta(){
         contaAtiva = true;
         System.out.println("Conta desbloqueada!");
+    }
+
+    void sacar(double valor){
+        if (!contaAtiva){
+            System.out.println("ERRO! Conta está bloqueada");
+        } else if (valor > saldo){
+            System.out.println("ERRO! Saldo insuficiente");
+        } else if (valor <= 0){
+            System.out.println("ERRO! Saque não pode ser menor ou igual a zero!");
+        } else {
+            System.out.println("Saque de R$" + valor + " realizado com sucesso!");
+            saldo -= valor;
+        }
     }
 }
