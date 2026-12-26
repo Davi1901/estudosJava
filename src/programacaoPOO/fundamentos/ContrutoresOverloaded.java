@@ -1,7 +1,7 @@
 package programacaoPOO.fundamentos;
 
 public class ContrutoresOverloaded {
-    public static void main(String[] args){
+    public static void main(String[] args) {
         Usuario usuario1 = new Usuario("Davi");
         Usuario usuario2 = new Usuario("Raphinha", "raphinhagoat1901@gmail.com");
         Usuario usuario3 = new Usuario("Dexter", "dexterseriallkiller1901@gmail.com", 51);
@@ -22,8 +22,8 @@ public class ContrutoresOverloaded {
         System.out.println("Idade: " + usuario3.idade);
         System.out.println("-------------------");
 
-        System.out.println(usuario4.nomeUsuario);
-        System.out.println(usuario4.email);
-        System.out.println(usuario4.idade);
+        System.out.println("Nome:" + usuario4.nomeUsuario);
+        System.out.println("Email:" + usuario4.email);
+        System.out.println("Idade:" + usuario4.idade);
     }
 }
