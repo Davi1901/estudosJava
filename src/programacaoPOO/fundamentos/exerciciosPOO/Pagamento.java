@@ -7,7 +7,9 @@ public class Pagamento {
     static int totalPagamentos = 0;
     static double volumeTotal = 0.0;
 
-    Pagamento() {
+    Pagamento(String pagador, double valor){
+        this.pagador = pagador;
+        this.valor = valor;
         this.pago = false;
         totalPagamentos++;
     }

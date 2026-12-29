@@ -4,14 +4,12 @@ public class PagamentoBoleto extends Pagamento {
     int diasAtrasado;
 
     PagamentoBoleto(String pagador, double valor) {
-        this.pagador = pagador;
-        this.valor = valor;
+        super(pagador, valor);
         this.diasAtrasado = 0;
     }
 
     PagamentoBoleto(String pagador, double valor, int diasAtrasado) {
-        this.pagador = pagador;
-        this.valor = valor;
+        super(pagador, valor);
         this.diasAtrasado = diasAtrasado;
     }
 

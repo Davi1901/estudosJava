@@ -4,14 +4,12 @@ public class PagamentoCartao extends Pagamento {
     int parcelas;
 
     PagamentoCartao(String pagador, double valor) {
-        this.pagador = pagador;
-        this.valor = valor;
+        super(pagador, valor);
         this.parcelas = 1;
     }
 
     PagamentoCartao(String pagador, double valor, int parcelas) {
-        this.pagador = pagador;
-        this.valor = valor;
+        super(pagador, valor);
         this.parcelas = parcelas;
     }
 
