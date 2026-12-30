@@ -1,9 +1,14 @@
 package programacaoPOO.fundamentos.exercicioPOO2;
+import java.util.Scanner;
 
 public class CentralTransferenciaApp {
     public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
         Transferencia.exibirResumo();
-        TransferenciaPix transferenciaPix = new TransferenciaPix("Davi", 1500.0, "davi@pix.com", true);
+        System.out.print("Digite o nome do remetente: ");
+        String nome = scanner.nextLine();
+        scanner.close();
+        TransferenciaPix transferenciaPix = new TransferenciaPix(nome, 1500.0, "davi@pix.com", true);
         TransferenciaPix transferenciaPix2 = new TransferenciaPix("Pedri", -300.0, "pedri@pix.com");
         TransferenciaTed transferenciaTed1 = new TransferenciaTed("Debra Morgan", 800.0);
         TransferenciaTed transferenciaTed2 = new TransferenciaTed("Angel Batista", 2000.0, 25.0);
