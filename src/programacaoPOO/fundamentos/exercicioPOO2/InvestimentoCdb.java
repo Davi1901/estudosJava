@@ -1,26 +1,25 @@
 package programacaoPOO.fundamentos.exercicioPOO2;
 
-public class InvestimentoCdb extends Investimento{
+public class InvestimentoCdb extends Investimento {
     int meses;
     double taxaMensal;
 
-    InvestimentoCdb(String titular, double valorAplicado, int meses){
+    InvestimentoCdb(String titular, double valorAplicado, int meses) {
         super(titular, valorAplicado);
         this.meses = meses;
         this.taxaMensal = 0.01;
     }
 
-    InvestimentoCdb(String titular, double valorAplicado, int meses, double taxaMensal){
+    InvestimentoCdb(String titular, double valorAplicado, int meses, double taxaMensal) {
         super(titular, valorAplicado);
         this.meses = meses;
         this.taxaMensal = taxaMensal;
     }
 
-    void aplicarRendimentoLiquido(){
-        if (!this.resgatado && this.valorAplicado > 0){
+    void aplicarRendimentoLiquido() {
+        if (!this.resgatado && this.valorAplicado > 0) {
             double rendimentoBruto = this.valorAplicado * this.taxaMensal * this.meses;
-            double imposto = 0.15;
-            rendimentoBruto *= imposto;
+            double imposto = rendimentoBruto * 0.15;
             double rendimentoLiquido = rendimentoBruto - imposto;
             this.valorAplicado += rendimentoLiquido;
 
@@ -28,8 +27,8 @@ public class InvestimentoCdb extends Investimento{
 
     }
 
-    void exibirPrazo(){
-        System.out.println("Quantidade de meses: " + this.meses);
+    void exibirPrazo() {
+        System.out.println("Prazo: " + this.meses + " meses");
     }
 
 }
